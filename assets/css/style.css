@@ -96,7 +96,7 @@ h3 {
 /* HEADER */
 header {
 
-    nav {
+    .header {
         display: flex;
         justify-content: space-between;
         align-items: center;
@@ -119,9 +119,9 @@ header {
 /* BURGERMENU */
 
 
-
 /* FOOTER */
-footer {
+footer,
+.burgerNav {
     background-color: var(--darkgrey);
     color: white;
     padding: var(--mediumGap) var(--padding-side);
@@ -132,57 +132,58 @@ footer {
     i {
         color: var(--lightPink);
     }
+}
 
-    .footerKontakt {
-        display: flex;
-        flex-direction: column;
-        gap: var(--spaceBetweenSections);
+.footerKontakt,
+.burgerKontakt {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spaceBetweenSections);
 
-        a {
-            color: white;
-        }
-
-        .kontakter {
-            display: flex;
-            flex-direction: column;
-            gap: var(--mediumGap);
-            align-items: flex-start;
-
-            div {
-                display: flex;
-                gap: var(--mediumGap);
-                align-items: center;
-            }
-        }
-
-        .socials {
-            display: flex;
-            gap: var(--mediumGap);
-            margin: 0 auto;
-
-            a {
-                i {
-                    font-size: 50px;
-                }
-            }
-        }
+    a {
+        color: white;
     }
 
-    .footerOpenings {
+    .kontakter {
         display: flex;
         flex-direction: column;
-        gap: var(--smallGap);
+        gap: var(--mediumGap);
+        align-items: flex-start;
 
         div {
             display: flex;
+            gap: var(--mediumGap);
             align-items: center;
-            justify-content: space-between;
-        }
-
-        hr {
-            border: 1px solid var(--lightPink);
-            width: 100%;
         }
     }
 
+    .socials {
+        display: flex;
+        gap: var(--mediumGap);
+        margin: 0 auto;
+
+        a {
+            i {
+                font-size: 50px;
+            }
+        }
+    }
+}
+
+.footerOpenings,
+.burgerOpenings {
+    display: flex;
+    flex-direction: column;
+    gap: var(--smallGap);
+
+    div {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    hr {
+        border: 1px solid var(--lightPink);
+        width: 100%;
+    }
 }

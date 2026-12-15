@@ -1,0 +1,65 @@
+/* MAIN */
+main {
+    padding: var(--mediumGap) var(--padding-side);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spaceBetweenSections);
+}
+
+/* LINKS */
+.kontaktIntro {
+    display: flex;
+    flex-direction: column;
+    gap: var(--mediumGap);
+}
+
+.kontaktLinks {
+    display: flex;
+    flex-direction: column;
+    gap: var(--mediumGap);
+    align-items: center;
+
+    div {
+        display: flex;
+        gap: var(--mediumGap);
+        align-items: center;
+
+        a {
+            color: black;
+        }
+
+        i {
+            color: var(--lightPink);
+        }
+    }
+
+}
+
+/* TIL FAQ */
+.tilFAQ {
+    display: flex;
+    flex-direction: column;
+
+
+    a {
+        color: black;
+        align-self: flex-end;
+    }
+}
+
+/* KONTAKTFORMULAR */
+.kontaktFormular {
+    display: flex;
+    flex-direction: column;
+    gap: var(--largeGap);
+
+    input,
+    textarea {
+        width: 100%;
+        padding: var(--smallGap);
+        border: none;
+        border-bottom: 3px solid var(--lightPink);
+        outline: none;
+
+    }
+}
