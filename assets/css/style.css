@@ -97,10 +97,14 @@ h3 {
 header {
 
     .header {
+        position: relative;
         display: flex;
         justify-content: space-between;
         align-items: center;
         padding: var(--smallGap) var(--padding-side);
+        transition: background-color 0.4s ease;
+        z-index: 100;
+
 
         img {
             width: 50px;
@@ -115,8 +119,82 @@ header {
     }
 }
 
+.menuOpen header .header {
+    background-color: var(--darkgrey);
+}
+
 
 /* BURGERMENU */
+.burgerLinks {
+    display: flex;
+    flex-direction: column;
+    gap: var(--largeGap);
+    align-items: center;
+    padding: 0;
+
+
+    li {
+        list-style: none;
+    }
+
+    a {
+        color: white;
+        text-decoration: none;
+        cursor: pointer;
+    }
+}
+
+.burgerNav {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    overflow-y: auto;
+    transform: translateY(-100%);
+    visibility: hidden;
+    transition: transform 0.4s ease, visibility 0.4s;
+}
+
+.burgerNav.open {
+    transform: translateY(0);
+    visibility: visible;
+    padding-top: 100px;
+}
+
+body.menuOpen {
+    overflow: hidden;
+}
+
+body.menuOpen footer {
+    display: none;
+}
+
+.burgerIkon {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+
+    span {
+        display: block;
+        width: 30px;
+        height: 3px;
+        background: var(--lightPink);
+        border-radius: 2px;
+        transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+}
+
+.burgerIkon.active span:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+}
+
+.burgerIkon.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.burgerIkon.active span:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+}
 
 
 /* FOOTER */
@@ -133,6 +211,7 @@ footer,
         color: var(--lightPink);
     }
 }
+
 
 .footerKontakt,
 .burgerKontakt {
