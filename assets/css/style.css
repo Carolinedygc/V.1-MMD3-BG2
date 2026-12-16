@@ -48,6 +48,12 @@ html {
 }
 
 /*  GENEREL */
+
+hr {
+    border: 1px solid var(--lightPink);
+    width: 100%;
+}
+
 main {
     margin: var(--padding-side);
 
