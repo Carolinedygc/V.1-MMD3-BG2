@@ -1,3 +1,4 @@
+// BURGERMENU
 const burger = document.querySelector('.burgerIkon');
 const burgerNav = document.querySelector('.burgerNav');
 

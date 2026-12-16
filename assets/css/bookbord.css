@@ -1,0 +1,44 @@
+main {
+    padding: var(--mediumGap) var(--padding-side);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spaceBetweenSections);
+}
+
+/* KONTAKTFORMULAR */
+.bookingFormular {
+    display: flex;
+    flex-direction: column;
+    gap: var(--largeGap);
+
+    input,
+    textarea {
+        width: 100%;
+        padding: var(--smallGap);
+        border: none;
+        border-bottom: 3px solid var(--lightPink);
+        outline: none;
+
+    }
+}
+
+.dateNTime {
+    display: flex;
+    justify-content: space-between;
+
+    div {
+        width: 45%;
+    }
+}
+
+.tilKontakt {
+    display: flex;
+    flex-direction: column;
+    gap: var(--smallGap);
+
+
+    a {
+        color: black;
+        align-self: flex-end;
+    }
+}

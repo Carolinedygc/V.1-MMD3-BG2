@@ -1,0 +1,11 @@
+main {
+    padding: var(--mediumGap) var(--padding-side);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spaceBetweenSections);
+}
+
+img {
+    height: 110px;
+    width: 110px;
+}
