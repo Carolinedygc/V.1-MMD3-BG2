@@ -5,7 +5,47 @@ main {
     gap: var(--spaceBetweenSections);
 }
 
+h3 {
+    font-weight: 800;
+}
+
 img {
-    height: 110px;
-    width: 110px;
+    height: 120px;
+    width: 100px;
+}
+
+.drinkTitle {
+    display: flex;
+    justify-content: space-between;
+}
+
+.beerCard,
+.cocktailCard {
+    display: flex;
+    gap: var(--smallGap);
+
+    div {
+        width: 100%;
+    }
+
+    .drinkDescription {
+        align-self: flex-end;
+
+        p {
+            font-size: 14px;
+        }
+    }
+
+
+    .cocktailIngredient {
+        display: flex;
+        gap: var(--smallGap);
+
+
+        .ingredientMeasure {}
+
+        .ingredient {
+            font-weight: 600;
+        }
+    }
 }
