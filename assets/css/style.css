@@ -48,14 +48,25 @@ html {
 }
 
 /*  GENEREL */
+main {
+    margin: var(--padding-side);
+
+    a {
+        color: black;
+    }
+}
+
 /* Buttons */
-button {
-    background-color: var(--darkPink);
-    color: white;
-    border: none;
-    padding: 10px 20px;
-    border-radius: 100px;
-    cursor: pointer;
+main {
+
+    button {
+        background-color: var(--darkPink);
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 100px;
+        cursor: pointer;
+    }
 }
 
 .pinkUnderline {
@@ -125,7 +136,7 @@ header {
 
 
 /* BURGERMENU */
-.burgerLinks {
+.burgerNavLinks {
     display: flex;
     flex-direction: column;
     gap: var(--largeGap);
@@ -140,6 +151,24 @@ header {
     a {
         color: white;
         text-decoration: none;
+        cursor: pointer;
+    }
+}
+
+.burgerAndreBarer {
+    display: flex;
+    flex-direction: column;
+    gap: var(--largeGap);
+    align-items: center;
+    padding: 0;
+
+
+    li {
+        list-style: none;
+    }
+
+    a {
+        color: white;
         cursor: pointer;
     }
 }
@@ -173,6 +202,8 @@ body.menuOpen footer {
     flex-direction: column;
     gap: 5px;
     background: none;
+    border: none;
+    cursor: pointer;
 
     span {
         display: block;
