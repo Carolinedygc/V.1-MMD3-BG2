@@ -1,0 +1,14 @@
+.sectionHeader {
+    display: flex;
+    justify-content: space-between;
+
+    * {
+        font-size: 24px;
+
+    }
+}
+
+.eventCard {
+
+    border: 2px solid var(--darkPink);
+}
