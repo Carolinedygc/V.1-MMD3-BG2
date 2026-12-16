@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Borgergade 2 | Book bord</title>
     <link rel="stylesheet" href="./assets/css/style.css" />
-    <link rel="stylesheet" href="./bookbord.html">
+    <link rel="stylesheet" href="./assets/css/bookbord.css">
     <script src="./assets/js/app.js" defer></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
@@ -14,7 +14,45 @@
 
 <body>
     <header></header>
-    <main></main>
+    <main>
+        <section class="tilKontakt">
+            <h1>Book bord</h1>
+            <p>Book bord her, ved spørgsmål så kontakt os </p>
+            <a href="kontakt.html" class="pinkUnderline">Gå til kontakt</a>
+        </section>
+
+        <section class="bookingFormular">
+            <h2>Booking formular</h2>
+            <p>Brug denne booking formular...</p>
+            <div>
+                <p>Fulde navn</p>
+                <input type="text" placeholder="Indtast fulde navn...">
+            </div>
+            <div>
+                <p>E-mail</p>
+                <input type="email" placeholder="Indtast e-mail...">
+            </div>
+            <div>
+                <p>Telefonnummer</p>
+                <input type="tel" placeholder="Indtast telefonnummer...">
+            </div>
+            <div class="dateNTime">
+                <div>
+                    <p>Dato</p>
+                    <input type="date" placeholder="Vælg dato...">
+                </div>
+                <div>
+                    <p>Tidspunkt</p>
+                    <input type="time" placeholder="Vælg tidspunkt...">
+                </div>
+            </div>
+            <div>
+                <p>Evt. kommentar</p>
+                <input type="text" placeholder="Skriv kommentar...">
+            </div>
+            <button>BOOK BORD</button>
+        </section>
+    </main>
     <footer></footer>
 </body>
 

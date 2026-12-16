@@ -1,0 +1,51 @@
+main {
+    padding: var(--mediumGap) var(--padding-side);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spaceBetweenSections);
+}
+
+h3 {
+    font-weight: 800;
+}
+
+img {
+    height: 120px;
+    width: 100px;
+}
+
+.drinkTitle {
+    display: flex;
+    justify-content: space-between;
+}
+
+.beerCard,
+.cocktailCard {
+    display: flex;
+    gap: var(--smallGap);
+
+    div {
+        width: 100%;
+    }
+
+    .drinkDescription {
+        align-self: flex-end;
+
+        p {
+            font-size: 14px;
+        }
+    }
+
+
+    .cocktailIngredient {
+        display: flex;
+        gap: var(--smallGap);
+
+
+        .ingredientMeasure {}
+
+        .ingredient {
+            font-weight: 600;
+        }
+    }
+}
