@@ -27,7 +27,7 @@
 
 
 
-// BARKORT & FAQ
+// BARKORT & FAQ ACCORDIONS
 const accordionButtons = document.querySelectorAll('.barkortAccordion button, .FAQAccordion button');
 
 accordionButtons.forEach((button) => {
