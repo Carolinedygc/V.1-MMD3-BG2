@@ -6,6 +6,7 @@
 
     * {
         font-size: 24px;
+        font-weight: bold;
 
     }
 }
@@ -88,4 +89,51 @@ section {
         }
     }
 
+}
+
+/* UGENS ØL FORSIDE */
+.ugensSection {
+
+    h3 {
+        font-weight: 800;
+    }
+
+    img {
+        height: 120px;
+        width: 80px;
+    }
+
+    b {
+        font-weight: 800;
+    }
+
+    .drinkTitle {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .beerCard {
+        display: flex;
+        gap: var(--smallGap);
+
+        div {
+            width: 100%;
+            height: auto;
+        }
+
+        .drinkDescription {
+            p {
+                font-size: 14px;
+            }
+        }
+
+
+
+    }
+}
+
+.safespaceSection {
+    iframe {
+        width: 100%;
+    }
 }
