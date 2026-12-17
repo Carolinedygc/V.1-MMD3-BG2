@@ -21,6 +21,21 @@ section {
     margin-bottom: var(--spaceBetweenSections);
 }
 
+
+/* HERO VIDEO */
+.hero {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+
+    video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 75%;
+    }
+}
+
 /* EVENT FORSIDE */
 
 .eventCard {
