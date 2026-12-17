@@ -1,3 +1,9 @@
+.accordions {
+    display: flex;
+    flex-direction: column;
+    gap: var(--largeGap);
+}
+
 .FAQAccordion {
     display: flex;
     flex-direction: column;
@@ -42,6 +48,10 @@
             flex-direction: column;
             gap: var(--mediumGap);
 
+            .burgerOpenings {
+                width: 80%;
+                align-self: center;
+            }
 
         }
     }
