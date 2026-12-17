@@ -71,6 +71,12 @@ main {
 /* Buttons */
 main {
 
+    padding: var(--mediumGap) var(--padding-side);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spaceBetweenSections);
+    margin: 0;
+
     button {
         background-color: var(--darkPink);
         color: white;
