@@ -1,0 +1,97 @@
+.eventHero {
+    height: 200px;
+    width: 100vw;
+    object-fit: cover;
+}
+
+
+
+h2 {
+    font-weight: 600;
+}
+
+
+.eventInfo {
+    display: flex;
+    flex-direction: column;
+    gap: var(--smallGap);
+
+    div {
+        display: flex;
+        align-items: center;
+        gap: var(--smallGap);
+    }
+
+
+
+    i {
+        width: 18px;
+        text-align: center;
+        flex-shrink: 0;
+        color: var(--lightPink);
+    }
+}
+
+/* READ MORE */
+/* skjul alt over 5 linjer, indtil man trykker på læs mere knap, som tilføjer class=expanded */
+.infoText {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 5;
+    overflow: hidden;
+}
+
+.infoText.expanded {
+    display: block;
+    -webkit-line-clamp: unset;
+}
+
+.readMoreBtn {
+    cursor: pointer;
+    display: inline-block;
+    margin-top: var(--smallGap);
+}
+
+
+/* IMG slider */
+.imageSlider {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+
+    .sliderImages {
+        width: 100%;
+        height: 100%;
+
+        img {
+            display: none;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        img.active {
+            display: block;
+        }
+    }
+
+    .sliderArrow {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        color: var(--darkPink);
+        font-size: 30px;
+        cursor: pointer;
+        padding: 10px;
+        z-index: 2;
+    }
+
+    .prev {
+        left: 5px;
+    }
+
+    .next {
+        right: 5px;
+    }
+}
