@@ -1,0 +1,44 @@
+.galleri {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--smallGap);
+
+    .galleriBillede {
+        transition: opacity 0.8s ease, transform 0.8s ease;
+        background-color: brown;
+
+
+        img {
+            display: block;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 1;
+            object-fit: cover;
+        }
+    }
+
+    .galleriBillede.synlig {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .galleriBillede.skjult {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    .galleriBillede:nth-child(even) {
+        transition-delay: 0.15s;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .galleri .galleriBillede.skjult {
+        opacity: 1;
+        transform: none;
+    }
+
+    .galleri .galleriBillede {
+        transition: none;
+    }
+}
