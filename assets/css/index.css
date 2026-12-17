@@ -17,9 +17,7 @@
     display: block;
 }
 
-section {
-    margin-bottom: var(--spaceBetweenSections);
-}
+
 
 
 /* HERO VIDEO */
@@ -38,16 +36,24 @@ section {
 
 /* EVENT FORSIDE */
 
+
+.eventCards {
+    display: flex;
+    flex-direction: column;
+    gap: var(--mediumGap);
+}
+
 .eventCard {
     border: 2px solid var(--darkPink);
     display: flex;
-    height: 250px;
+    flex-direction: column;
+    /* height: 250px; */
     box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.25);
 
 
     img {
-        width: 40%;
-        height: 100%;
+        width: 100%;
+        height: 150px;
         object-fit: cover;
 
     }
@@ -55,12 +61,16 @@ section {
     .eventInfo {
         display: flex;
         flex-direction: column;
-        gap: var(--smallGap);
+        /* gap: var(--smallGap); */
 
         div {
             display: flex;
             align-items: center;
             gap: 12px;
+        }
+
+        p {
+            font-size: 14px;
         }
 
         i {
@@ -75,8 +85,13 @@ section {
         flex: 1;
         display: flex;
         flex-direction: column;
-        justify-content: space-between;
+        gap: var(--smallGap);
         margin: var(--smallGap);
+
+        h3 {
+            font-weight: bold;
+        }
+
     }
 }
 
@@ -85,7 +100,7 @@ section {
 
 .kunstContent {
     display: flex;
-    height: 200px;
+    height: 250px;
     gap: var(--smallGap);
 
 
@@ -150,5 +165,6 @@ section {
 .safespaceSection {
     iframe {
         width: 100%;
+        height: 250px;
     }
 }
