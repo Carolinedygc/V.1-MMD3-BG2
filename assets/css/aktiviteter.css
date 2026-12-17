@@ -1,0 +1,33 @@
+.aktivitetCards {
+    display: flex;
+    flex-direction: column;
+    gap: var(--mediumGap);
+}
+
+.aktivitetCard {
+    border: 2px solid var(--darkPink);
+
+    display: flex;
+    flex-direction: column;
+
+    img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+    }
+
+    .aktivitetCardText {
+        margin: var(--smallGap);
+    }
+
+    .aktivitetCardHeadline {
+        display: flex;
+        justify-content: space-between;
+
+        * {
+            font-weight: bold
+        }
+
+        ;
+    }
+}
