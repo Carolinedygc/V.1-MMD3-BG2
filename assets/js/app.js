@@ -28,7 +28,7 @@
 
 
 // BARKORT & FAQ ACCORDIONS
-const accordionButtons = document.querySelectorAll('.barkortAccordion button, .FAQAccordion button');
+const accordionButtons = document.querySelectorAll('.barkortAccordion button, .FAQAccordion button, .artInfoSection button');
 
 accordionButtons.forEach((button) => {
     const body = document.getElementById(button.getAttribute('aria-controls'));
