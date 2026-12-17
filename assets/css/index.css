@@ -17,9 +17,7 @@
     display: block;
 }
 
-section {
-    margin-bottom: var(--spaceBetweenSections);
-}
+
 
 
 /* HERO VIDEO */
@@ -85,7 +83,7 @@ section {
 
 .kunstContent {
     display: flex;
-    height: 200px;
+    height: 250px;
     gap: var(--smallGap);
 
 
