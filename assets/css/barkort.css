@@ -1,18 +1,66 @@
-main {
-    padding: var(--mediumGap) var(--padding-side);
-    display: flex;
-    flex-direction: column;
-    gap: var(--spaceBetweenSections);
-}
-
 h3 {
     font-weight: 800;
 }
 
 img {
     height: 120px;
-    width: 100px;
+    width: 80px;
 }
+
+
+
+.barkortAccordion {
+    display: flex;
+    flex-direction: column;
+    gap: var(--mediumGap);
+
+    button {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        border-radius: 0;
+        border-bottom: 3px solid var(--lightPink);
+        color: black;
+        background: none;
+        padding: var(--smallGap) 0;
+        cursor: pointer;
+
+        i {
+            transition: transform 0.3s ease;
+        }
+    }
+
+    button.isOpen i {
+        transform: rotate(180deg);
+    }
+
+    .openAccordion {
+        display: grid;
+        grid-template-rows: 0fr;
+        transition: grid-template-rows 0.3s ease;
+
+        &.isOpen {
+            grid-template-rows: 1fr;
+        }
+
+        .accordionIndhold {
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            gap: var(--mediumGap);
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
 
 .drinkTitle {
     display: flex;
@@ -26,10 +74,11 @@ img {
 
     div {
         width: 100%;
+        height: auto;
     }
 
     .drinkDescription {
-        align-self: flex-end;
+
 
         p {
             font-size: 14px;
@@ -41,8 +90,6 @@ img {
         display: flex;
         gap: var(--smallGap);
 
-
-        .ingredientMeasure {}
 
         .ingredient {
             font-weight: 600;

@@ -63,8 +63,20 @@ main {
     }
 }
 
+.introContainer {
+    display: flex;
+    flex-direction: column;
+    gap: var(--smallGap);
+}
+
 /* Buttons */
 main {
+
+    padding: var(--mediumGap) var(--padding-side);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spaceBetweenSections);
+    margin: 0;
 
     button {
         background-color: var(--darkPink);
@@ -92,6 +104,14 @@ a {
     padding: 0;
     margin: 0;
     font-family: var(--font);
+}
+
+h3,
+h4,
+h5,
+h6,
+p,
+a {
     font-weight: 300;
 }
 
