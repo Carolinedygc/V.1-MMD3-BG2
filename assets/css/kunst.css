@@ -1,0 +1,63 @@
+.artInfo {
+    display: flex;
+    flex-direction: column;
+    gap: var(--largeGap);
+}
+
+.artInfoSection {
+    display: flex;
+    flex-direction: column;
+    gap: var(--mediumGap);
+
+    button {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        border-radius: 0;
+        border-bottom: 3px solid var(--lightPink);
+        color: black;
+        background: none;
+        padding: var(--smallGap) 0;
+        cursor: pointer;
+        text-align: left;
+
+        i {
+            transition: transform 0.3s ease;
+        }
+    }
+
+    button.isOpen i {
+        transform: rotate(180deg);
+    }
+
+    .artInfoContent {
+        display: grid;
+        grid-template-rows: 0fr;
+        transition: grid-template-rows 0.3s ease;
+
+        &.isOpen {
+            grid-template-rows: 1fr;
+        }
+
+        .artInfoText {
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            gap: var(--mediumGap);
+
+            .burgerOpenings {
+                width: 80%;
+                align-self: center;
+            }
+        }
+    }
+}
+
+ul {
+    margin: 0;
+}
+
+td {
+    text-align: center;
+}
