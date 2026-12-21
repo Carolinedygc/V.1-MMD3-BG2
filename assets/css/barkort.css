@@ -118,7 +118,8 @@ b {
     }
 
     .beerCard,
-    .cocktailCard {
+    .cocktailCard,
+    .shotsCard {
         gap: var(--largeGap);
         width: 80%;
         margin: auto;
