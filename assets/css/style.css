@@ -71,7 +71,6 @@ main {
 
 /* Buttons */
 main {
-
     padding: var(--mediumGap) var(--padding-side);
     display: flex;
     flex-direction: column;
@@ -270,14 +269,16 @@ footer,
     background-color: var(--darkgrey);
     color: white;
     padding: var(--mediumGap) var(--padding-side);
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
     gap: var(--spaceBetweenSections);
-    flex-direction: column;
 
     i {
         color: var(--lightPink);
     }
 }
+
+
 
 
 .footerKontakt,
@@ -328,4 +329,106 @@ footer,
         justify-content: space-between;
     }
 
+}
+
+.headerNav {
+    display: none;
+}
+
+
+
+/* TABLET (stående)*/
+@media(min-width: 820px) {
+
+
+    button,
+    .button {
+        width: fit-content;
+        align-self: flex-end;
+    }
+
+
+    header .header {
+        padding: 2rem 4rem;
+    }
+
+    main {
+        padding: var(--mediumGap) 12rem;
+    }
+
+
+
+    .kontakter,
+    .burgerOpenings,
+    .footerOpenings {
+        padding: var(--mediumGap) 6rem;
+    }
+}
+
+
+
+/* TABLET (liggende)*/
+@media(min-width: 1180px) {
+
+    h1,
+    h2 {
+        font-size: 32px;
+    }
+
+    header .header {
+        padding: 2rem 4rem;
+    }
+
+    main {
+        padding: var(--mediumGap) 16rem;
+    }
+
+    .footerOpenings {
+        padding: var(--mediumGap) 16rem;
+    }
+
+    .burgerNav,
+    .burgerIkon {
+        display: none;
+    }
+
+    .headerNav {
+        display: block;
+
+        .navLinks {
+            display: flex;
+            gap: var(--largeGap);
+
+            li {
+                list-style: none;
+            }
+        }
+
+        a {
+            font-size: 20px;
+            font-weight: 500;
+            color: black;
+            text-decoration: none;
+        }
+
+
+    }
+}
+
+/* DESKTOP */
+@media(min-width: 1900px) {
+
+    main {
+        padding: var(--mediumGap) 24rem;
+    }
+
+    footer {
+        padding: var(--mediumGap) 24rem;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .kontakter,
+    .footerOpenings {
+        padding: var(--spaceBetweenSections) 0;
+    }
 }

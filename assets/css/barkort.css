@@ -4,7 +4,7 @@ h3 {
 
 img {
     height: 120px;
-    width: 80px;
+    width: 30%;
     object-fit: cover;
 }
 
@@ -63,10 +63,6 @@ b {
 
 
 
-
-
-
-
 .drinkTitle {
     display: flex;
     justify-content: space-between;
@@ -101,3 +97,33 @@ b {
         }
     }
 }
+
+
+/* TABLET (stående)*/
+@media(min-width: 820px) {
+
+    img {
+        width: 80%;
+        height: 150px;
+    }
+}
+
+
+
+/* TABLET (liggende)*/
+@media(min-width: 1180px) {
+    img {
+        width: 50%;
+        height: 180px;
+    }
+
+    .beerCard,
+    .cocktailCard {
+        gap: var(--largeGap);
+        width: 80%;
+        margin: auto;
+    }
+}
+
+/* DESKTOP */
+@media(min-width: 2024px) {}

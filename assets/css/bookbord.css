@@ -1,4 +1,9 @@
 /* KONTAKTFORMULAR */
+main {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+}
+
 .bookingFormular {
     display: flex;
     flex-direction: column;
@@ -35,3 +40,25 @@
         align-self: flex-end;
     }
 }
+
+/* TABLET (stående) */
+
+@media(min-width: 820px) {}
+
+/* TABLET (liggende)*/
+@media(min-width: 1180px) {
+    main {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .introContainer {
+        grid-column: 1/2;
+    }
+
+    .bookingFormular {
+        grid-column: 2/-1;
+    }
+}
+
+/* DESKTOP */
+@media(min-width: 2024px) {}
