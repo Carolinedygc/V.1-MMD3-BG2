@@ -51,8 +51,8 @@ b {
 
         .accordionIndhold {
             overflow: hidden;
-            display: flex;
-            flex-direction: column;
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
             gap: var(--mediumGap);
         }
     }
@@ -112,19 +112,17 @@ b {
 
 /* TABLET (liggende)*/
 @media(min-width: 1180px) {
-    img {
-        width: 50%;
-        height: 180px;
-    }
 
-    .beerCard,
-    .cocktailCard,
-    .shotsCard {
-        gap: var(--largeGap);
-        width: 80%;
-        margin: auto;
+
+
+    .barkortAccordion .openAccordion .accordionIndhold {
+        grid-template-columns: repeat(2, 1fr);
+
+        img {
+            width: 40%;
+        }
     }
 }
 
 /* DESKTOP */
-@media(min-width: 2024px) {}
+@media(min-width: 1900px) {}
