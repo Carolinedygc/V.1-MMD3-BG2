@@ -56,3 +56,20 @@
         }
     }
 }
+
+
+/* TABLET (stående)*/
+@media(min-width: 820px) {
+
+    .burgerOpenings {
+        padding: 0;
+    }
+}
+
+
+
+/* TABLET (liggende)*/
+@media(min-width: 1180px) {}
+
+/* DESKTOP */
+@media(min-width: 1900px) {}
