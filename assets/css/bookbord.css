@@ -18,6 +18,23 @@ main {
         outline: none;
 
     }
+
+    label {
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        gap: var(--smallGap);
+
+        input {
+            width: fit-content;
+        }
+
+        p {
+            span {
+                text-decoration: underline;
+            }
+        }
+    }
 }
 
 .dateNTime {
