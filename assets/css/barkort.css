@@ -50,15 +50,52 @@ b {
         }
 
         .accordionIndhold {
-            overflow: hidden;
             display: flex;
             flex-direction: column;
-            gap: var(--mediumGap);
+            gap: var(--largeGap);
         }
     }
 }
 
+.prisGruppe {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: var(--mediumGap);
 
+    .pris {
+        display: flex;
+        gap: var(--largeGap);
+        justify-content: center;
+        align-items: center;
+
+        .prisFarve {
+            height: 12px;
+            width: 12px;
+            border-radius: 100px;
+        }
+
+        .green {
+            background-color: green;
+        }
+
+        .blue {
+            background-color: blue;
+        }
+
+        .yellow {
+            background-color: yellow;
+        }
+
+        .orange {
+            background-color: orange;
+        }
+
+        .black {
+            background-color: darkgrey;
+        }
+    }
+}
 
 
 
