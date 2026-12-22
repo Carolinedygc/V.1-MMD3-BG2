@@ -1,3 +1,8 @@
+main {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+}
+
 /* GENEREL */
 .sectionHeader {
     display: flex;
@@ -17,7 +22,19 @@
     display: block;
 }
 
+.velkomst {
+    display: flex;
+    flex-direction: column;
+    gap: var(--smallGap);
 
+    h1 {
+        font-size: 40px;
+    }
+
+    span {
+        color: var(--darkPink);
+    }
+}
 
 
 /* HERO VIDEO */
@@ -184,6 +201,12 @@
         width: 80%;
         height: 150px;
     }
+
+    .velkomst {
+        h1 {
+            font-size: 56px;
+        }
+    }
 }
 
 /* TABLET (liggende)*/
@@ -199,11 +222,21 @@
         }
     }
 
-    main {
-        padding: var(--mediumGap) 30rem;
+    .velkomst {
+        h1 {
+            font-size: 74px;
+        }
     }
 
 }
 
 /* DESKTOP */
-@media(min-width: 1900px) {}
+@media(min-width: 1900px) {
+    /* main {
+        grid-template-columns: repeat(2, 1fr);
+
+        .velkomst {
+            grid-column: 1/-1;
+        }
+    } */
+}
