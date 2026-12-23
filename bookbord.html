@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="./assets/css/style.css" />
     <link rel="stylesheet" href="./assets/css/bookbord.css">
     <script src="./assets/js/app.js" defer></script>
+    <script src="./assets/js/successBesked.js" defer></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
 </head>
@@ -21,8 +22,8 @@
                 stemning og hyggelige stunder hos os.</p>
             <p>Når du sender en forespørgsel, er din reservation endnu ikke bekræftet. Du er først sikret et bord, når
                 du modtager en bekræftelse på mail.</p>
-            <p>Vi bestræber os på at vende tilbage inden for et par time, indenfor barens åbningstider.</p>
-            <p>Ved yderligere spørgsmål <a href=" kontakt.html" class="pinkUnderline">gå til kontakt</a></p>
+            <p>Vi bestræber os på at vende tilbage inden for et par time, inden for barens åbningstider.</p>
+            <p>Ved yderligere spørgsmål <a href="kontakt.html" class="pinkUnderline">gå til kontakt</a></p>
 
         </section>
 
@@ -57,8 +58,22 @@
                 <input type="checkbox">
                 <p>Jeg har læst og accepteret <span>privatpolitikken</span></p>
             </label>
-            <button>SEND BOOKINGFORESPRØGSEL</button>
+            <button id="sendBooking">SEND BOOKINGFORESPRØGSEL</button>
         </section>
+
+
+        <div class="successOverlay" id="successPopup">
+            <article class="successPopup" role="dialog" aria-modal="true" aria-labelledby="successTitle">
+                <button type="button" class="successClose" id="successClose" aria-label="Luk">
+                    <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                </button>
+                <i class="fa-solid fa-paper-plane successIcon" aria-hidden="true"></i>
+                <h2 id="successTitle">Tak for din forespørgsel!</h2>
+                <p>Din forespørgsel er sendt afsted, og vi stræber efter at du får svar om ikke så længe.</p>
+            </article>
+        </div>
+
+
     </main>
     <footer></footer>
 </body>
