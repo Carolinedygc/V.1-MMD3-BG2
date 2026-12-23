@@ -230,13 +230,35 @@ main {
 
 }
 
+
+
 /* DESKTOP */
-@media(min-width: 1900px) {
-    /* main {
+@media(min-width: 1024px) {
+
+    .eventCard {
+        flex-direction: row;
+
+        img {
+            height: 200px;
+            width: 40%;
+            object-fit: cover;
+        }
+
+    }
+
+}
+
+/* DESKTOP (STOR)*/
+@media(min-width: 1400px) {
+    main {
         grid-template-columns: repeat(2, 1fr);
 
-        .velkomst {
+        .velkomst,
+        .eventSection,
+        .kunstSection {
             grid-column: 1/-1;
         }
-    } */
+    }
+
+
 }
