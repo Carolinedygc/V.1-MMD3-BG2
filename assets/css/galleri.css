@@ -43,8 +43,8 @@
     }
 }
 
-/* TABLET (stående)*/
-@media(min-width: 820px) {
+/* TABLET*/
+@media(min-width: 760px) {
     .galleri {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
@@ -52,16 +52,16 @@
 
 }
 
-/* TABLET (liggende)*/
-@media(min-width: 1180px) {
+/* DESKTOP */
+@media(min-width: 1024px) {
     .galleri {
         display: grid;
         grid-template-columns: repeat(4, 1fr);
     }
 }
 
-/* DESKTOP */
-@media(min-width: 1900px) {
+/* DESKTOP (STOR)*/
+@media(min-width: 1400px) {
     .galleri {
         display: grid;
         grid-template-columns: repeat(5, 1fr);

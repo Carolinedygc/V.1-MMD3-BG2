@@ -58,8 +58,8 @@
 }
 
 
-/* TABLET (stående)*/
-@media(min-width: 820px) {
+/* TABLET*/
+@media(min-width: 760px) {
 
     .burgerOpenings {
         padding: 0;
@@ -68,8 +68,8 @@
 
 
 
-/* TABLET (liggende)*/
-@media(min-width: 1180px) {}
+/* DESKTOP*/
+@media(min-width: 1024px) {}
 
-/* DESKTOP */
-@media(min-width: 1900px) {}
+/* DESKTOP (STOR)*/
+@media(min-width: 1400px) {}

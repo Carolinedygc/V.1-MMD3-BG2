@@ -404,8 +404,8 @@ footer,
 
 
 
-/* TABLET (stående)*/
-@media(min-width: 820px) {
+/* TABLET LIGGENDE */
+@media(min-width: 760px) {
 
 
     button,
@@ -432,9 +432,8 @@ footer,
 }
 
 
-
-/* TABLET (liggende)*/
-@media(min-width: 1180px) {
+/* DESKTOP */
+@media(min-width: 1024px) {
 
     h1,
     h2 {
@@ -446,11 +445,11 @@ footer,
     }
 
     main {
-        padding: var(--mediumGap) 16rem;
+        padding: var(--mediumGap) 14rem;
     }
 
     footer {
-        padding: var(--mediumGap) 16rem;
+        padding: var(--mediumGap) 14rem;
     }
 
     .burgerNav,
@@ -498,8 +497,8 @@ footer,
     }
 }
 
-/* DESKTOP */
-@media(min-width: 1900px) {
+/* DESKTOP (STOR)*/
+@media(min-width: 1400px) {
 
     main {
         padding: var(--mediumGap) 24rem;

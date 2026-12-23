@@ -44,15 +44,11 @@
 
 
 /* TABLET (stående)*/
-@media(min-width: 820px) {}
+@media(min-width: 760px) {}
 
-
-/* TABLET (liggende)*/
-@media(min-width: 1180px) {}
 
 /* DESKTOP */
-@media(min-width: 1900px) {
-
+@media(min-width: 1180px) {
     .aktivitetCards {
         grid-template-columns: repeat(2, 1fr);
     }

@@ -76,8 +76,8 @@
     }
 }
 
-/* TABLET (stående)*/
-@media(min-width: 820px) {
+/* TABLET */
+@media(min-width: 760px) {
 
     .eventInfo {
         gap: 10px;
@@ -96,11 +96,11 @@
 
 
 
-/* TABLET (liggende)*/
-@media(min-width: 1180px) {}
+/* DESKTOP*/
+@media(min-width: 1024px) {}
 
-/* DESKTOP */
-@media(min-width: 1900px) {
+/* DESKTOP (STOR)*/
+@media(min-width: 1400px) {
 
     .eventCards {
         display: grid;

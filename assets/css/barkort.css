@@ -137,8 +137,8 @@ b {
 }
 
 
-/* TABLET (stående)*/
-@media(min-width: 820px) {
+/* TABLET*/
+@media(min-width: 760px) {
 
     img {
         width: 80%;
@@ -148,8 +148,8 @@ b {
 
 
 
-/* TABLET (liggende)*/
-@media(min-width: 1180px) {
+/* DESKTOP*/
+@media(min-width: 1024px) {
 
 
 
@@ -161,6 +161,3 @@ b {
         }
     }
 }
-
-/* DESKTOP */
-@media(min-width: 1900px) {}
