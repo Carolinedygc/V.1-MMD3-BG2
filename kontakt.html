@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="./assets/css/style.css" />
     <link rel="stylesheet" href="./assets/css/kontakt.css">
     <script src="./assets/js/app.js" defer></script>
+    <script src="./assets/js/successBesked.js" defer></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
 </head>
@@ -81,8 +82,19 @@
                 <p>Besked</p>
                 <input type="text" placeholder="Skriv besked...">
             </div>
-            <button>SEND BESKED</button>
+            <button id="sendBesked">SEND BESKED</button>
         </section>
+
+        <div class="successOverlay" id="successPopup">
+            <article class="successPopup" role="dialog" aria-modal="true" aria-labelledby="successTitle">
+                <button type="button" class="successClose" id="successClose" aria-label="Luk">
+                    <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                </button>
+                <i class="fa-solid fa-paper-plane successIcon" aria-hidden="true"></i>
+                <h2 id="successTitle">Tak for din besked!</h2>
+                <p>Din besked er sendt afsted, og vi vender tilbage hurtigst muligt.</p>
+            </article>
+        </div>
     </main>
     <footer></footer>
 </body>
